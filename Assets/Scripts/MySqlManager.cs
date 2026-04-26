@@ -5,8 +5,8 @@ using UnityEngine.Networking;
 
 public static class MySqlManager
 {
-    private static readonly string REGISTER_USER_URL = "http://localhost/UnitySaranganiBackend/GetInfoUser.php";
-    private static readonly string LOGIN_USER_URL = "http://localhost/UnitySaranganiBackend/LoginInfoUser.php";
+    private static readonly string REGISTER_USER_URL = "http://10.0.22.35/my_game/GetInfoUser.php";
+    private static readonly string LOGIN_USER_URL = "http://10.0.22.35/my_game/LoginInfoUser.php";
 
     public static async Task<bool> RegisterUser(string email, string password, string username)
     {
@@ -16,7 +16,7 @@ public static class MySqlManager
             { "username", username },
             { "password", password }
         });
-    }
+    } 
 
     public static async Task<bool> LoginUser(string email, string password)
     {

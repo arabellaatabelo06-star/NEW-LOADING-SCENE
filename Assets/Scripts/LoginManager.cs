@@ -22,7 +22,7 @@ public class LoginManager : MonoBehaviour
 
     [Header("Scene Transition")]
     [SerializeField] private float loginSuccessDelay = 1.5f;
-    [SerializeField] private int nextSceneIndex = 1;
+    [SerializeField] private int nextSceneIndex = 2;
 
     [Header("Message Colors")]
     [SerializeField] private Color successColor = new Color32(0, 120, 0, 255);
